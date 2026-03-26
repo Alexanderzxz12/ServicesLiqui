@@ -1,0 +1,15 @@
+C:\Users\AHUAMAN-PC\Desktop\ServicesLiqui\ServicesLiqui\bin\Debug\ServicesLiqui.exe.config
+C:\Users\AHUAMAN-PC\Desktop\ServicesLiqui\ServicesLiqui\bin\Debug\ServicesLiqui.exe
+C:\Users\AHUAMAN-PC\Desktop\ServicesLiqui\ServicesLiqui\bin\Debug\ServicesLiqui.pdb
+C:\Users\AHUAMAN-PC\Desktop\ServicesLiqui\ServicesLiqui\obj\Debug\ServicesLiqui.csproj.AssemblyReference.cache
+C:\Users\AHUAMAN-PC\Desktop\ServicesLiqui\ServicesLiqui\obj\Debug\ServicesLiqui.Form1.resources
+C:\Users\AHUAMAN-PC\Desktop\ServicesLiqui\ServicesLiqui\obj\Debug\ServicesLiqui.Properties.Resources.resources
+C:\Users\AHUAMAN-PC\Desktop\ServicesLiqui\ServicesLiqui\obj\Debug\ServicesLiqui.csproj.GenerateResource.cache
+C:\Users\AHUAMAN-PC\Desktop\ServicesLiqui\ServicesLiqui\obj\Debug\ServicesLiqui.csproj.CoreCompileInputs.cache
+C:\Users\AHUAMAN-PC\Desktop\ServicesLiqui\ServicesLiqui\obj\Debug\ServicesLiqui.exe
+C:\Users\AHUAMAN-PC\Desktop\ServicesLiqui\ServicesLiqui\obj\Debug\ServicesLiqui.pdb
+C:\Users\AHUAMAN-PC\Desktop\ServicesLiqui\ServicesLiqui\bin\Debug\ServicesLiqui.exe.manifest
+C:\Users\AHUAMAN-PC\Desktop\ServicesLiqui\ServicesLiqui\bin\Debug\ServicesLiqui.application
+C:\Users\AHUAMAN-PC\Desktop\ServicesLiqui\ServicesLiqui\obj\Debug\ServicesLiqui.exe.manifest
+C:\Users\AHUAMAN-PC\Desktop\ServicesLiqui\ServicesLiqui\obj\Debug\ServicesLiqui.application
+C:\Users\AHUAMAN-PC\Desktop\ServicesLiqui\ServicesLiqui\obj\Debug\ServicesLiqui.exe.config
